@@ -1,2 +1,13 @@
 # Workshop3-edit_galaxy_analysis_script
-This repository is for practicing a GitHub version control workflow on a python script for reading in and exploring a table of galaxy properties.
+
+## Description
+
+galaxies_analysis.py is used to analyze galaxies, focusing on their distance and star formation rate. 
+
+## Usage
+
+Download the accompanying "Data" folder, or use the code on your own SDSS survey data.
+
+## Author Information
+
+This code was originally authored by @ksanderso1 and further developed here. 
